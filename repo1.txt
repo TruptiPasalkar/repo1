@@ -1,0 +1,417 @@
+Sure! Let's complete your **entire Q.1 Bitbucket Repository Management practical**, from beginning to end, with all Git Bash commands and Bitbucket website steps.
+
+I'll use your existing repository:
+
+- **Repository:** `branchpractice`
+- **Bitbucket username:** `cloudgitlabtrupti`
+- **Local folder:** `bitbucket_practical`
+- **Current branch:** `main`
+
+You have already completed Task 1, so we will include it for your practical record and continue from where you stopped.
+
+# **Q.1 Bitbucket Repository Management**
+
+## **Task 1: Creating and Configuring a Bitbucket Repository**
+
+Already completed
+
+### **Step 1: Open Git Bash**
+
+Check Git installation:
+
+```
+git --version
+```
+
+### **Step 2: Configure Git username and email**
+
+```
+git config --global user.name "Trupti Pasalkar"
+git config --global user.email "truptipasalkar1@gmail.com"
+```
+
+Verify:
+
+```
+git config --list
+```
+
+### **Step 3: Create a practical folder**
+
+```
+mkdir bitbucket_practical
+cd bitbucket_practical
+```
+
+### **Step 4: Create a repository on Bitbucket**
+
+1. Visit [Bitbucket](https://bitbucket.org/?utm_source=chatgpt.com).
+2. Log in.
+3. Click Create Repository.
+4. Enter repository name: `branchpractice`.
+5. Add description: `Bitbucket Repository Management Practical`.
+6. Select Private.
+7. Create the repository.
+
+### **Step 5: Clone the repository**
+
+```
+git clone https://bitbucket.org/cloudgitlabtrupti/branchpractice.git
+```
+
+### **Step 6: Enter the repository**
+
+```
+cd branchpractice
+```
+
+### **Step 7: Create README.md**
+
+```
+notepad README.md
+```
+
+Add:
+
+```
+# Bitbucket Repository Management
+
+## Objective
+To understand repository creation and management using Bitbucket.
+
+## Tasks
+1. Creating and configuring a repository.
+2. Setting up access controls.
+3. Working with branches and pull requests.
+
+## Tools Used
+- Git
+- Git Bash
+- Bitbucket
+```
+
+Save and close Notepad.
+
+### **Step 8: Add, commit and push**
+
+```
+git add README.md
+git commit -m "Add README file"
+git push origin main
+```
+
+**Task 1 result:** Repository created, cloned, and README.md successfully pushed to Bitbucket.
+
+## **Task 2: Setting Up Access Controls**
+
+Since you don't have another person's Bitbucket account, you can document the permission process. However, actual invitation and permission-change verification will require another account.
+
+### **Step 1: Open repository settings**
+
+1. Open your `branchpractice` repository.
+2. Click Repository settings.
+3. Find User and group access or Access management.
+4. Open the access management page.
+
+### **Step 2: Understand Read permission**
+
+Read permission allows a collaborator to:
+
+- View repository files.
+- Clone the repository.
+- Read commit history.
+
+It does not allow direct pushing of changes.
+
+### **Step 3: Understand Write permission**
+
+Write permission allows a collaborator to:
+
+- View and clone the repository.
+- Push changes.
+- Create and work with branches.
+
+### **Step 4: Create an access control documentation file**
+
+Return to Git Bash. Make sure you are inside:
+
+```
+~/bitbucket_practical/branchpractice
+```
+
+Run:
+
+```
+notepad access-control.md
+```
+
+Write:
+
+```
+# Access Control Management
+
+## Objective
+To understand and manage collaborator permissions
+in a Bitbucket repository.
+
+## Read Permission
+Read permission allows users to view and clone
+the repository but does not allow pushing changes.
+
+## Write Permission
+Write permission allows users to push changes
+and contribute to the repository.
+
+## Permission Management
+1. Opened Repository settings.
+2. Located User and group access.
+3. Studied Read and Write permissions.
+4. Documented the access control process.
+
+## Conclusion
+Access control permissions in Bitbucket were studied
+and documented successfully.
+```
+
+Save and close Notepad.
+
+### **Step 5: Push the documentation file**
+
+```
+git add access-control.md
+```
+
+```
+git commit -m "Add access control documentation"
+```
+
+```
+git push origin main
+```
+
+Documentation completed
+
+Note: This completes the documentation part, not the actual collaborator invitation, permission update, or push verification.
+
+## **Task 3: Working with Branches**
+
+Now we will perform the actual branch and pull request operations.
+
+### **Step 1: Check your current branch**
+
+```
+git branch
+```
+
+You should see:
+
+```
+* main
+```
+
+### **Step 2: Create a new branch**
+
+```
+git checkout -b feature/update-readme
+```
+
+Expected output:
+
+```
+Switched to a new branch 'feature/update-readme'
+```
+
+### **Step 3: Verify the branch**
+
+```
+git branch
+```
+
+Expected output:
+
+```
+* feature/update-readme
+  main
+```
+
+The `*` indicates your current branch.
+
+### **Step 4: Update README.md**
+
+```
+notepad README.md
+```
+
+Add the following content at the bottom:
+
+```
+## Branch Management
+
+This repository demonstrates feature branch creation,
+README updates, and pull request merging.
+
+## Practical Status
+
+Feature branch created successfully.
+```
+
+Save and close Notepad.
+
+### **Step 5: Check modified files**
+
+```
+git status
+```
+
+Expected output will show:
+
+```
+modified: README.md
+```
+
+### **Step 6: Stage the changes**
+
+```
+git add README.md
+```
+
+### **Step 7: Commit the changes**
+
+```
+git commit -m "Update README on feature branch"
+```
+
+### **Step 8: Push the feature branch**
+
+```
+git push -u origin feature/update-readme
+```
+
+Expected output should indicate that the new branch was pushed successfully.
+
+Feature branch pushed
+
+### **Step 9: Create Pull Request in Bitbucket**
+
+Now open your repository:
+
+[Open branchpractice on Bitbucket](https://bitbucket.org/cloudgitlabtrupti/branchpractice?utm_source=chatgpt.com)
+
+Follow these steps:
+
+1. Click **Pull requests**.
+2. Click **Create pull request**.
+3. Select the source and destination branches.
+
+**Pull request details**
+
+Source branch
+
+`feature/update-readme`
+
+Destination branch
+
+`main`
+
+**Title:** Update README
+
+**Description:** Updated README with branch management details.
+
+4\. Click **Create pull request**.
+
+### **Step 10: Review and merge**
+
+1. Open your newly created pull request.
+2. Review the README changes.
+3. Click Merge.
+4. Confirm the merge.
+
+You can merge your own PR if Bitbucket's repository permissions and branch restrictions allow it.
+
+### **Step 11: Update your local main branch**
+
+Return to Git Bash:
+
+```
+git checkout main
+```
+
+Pull the merged changes:
+
+```
+git pull origin main
+```
+
+### **Step 12: Verify all files**
+
+```
+ls
+```
+
+You should see:
+
+```
+README.md
+access-control.md
+```
+
+Check Git status:
+
+```
+git status
+```
+
+Expected:
+
+```
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+# **Final practical checklist**
+
+Use this to track your practical completion.
+
+**Your practical progress**
+
+# **4/14**
+
+Create Bitbucket repository
+
+Clone repository
+
+Create README.md
+
+Commit and push README.md
+
+Invite collaborator with Read access
+
+Change permission to Write
+
+Verify collaborator can push
+
+Create and push access-control.md
+
+Create feature/update-readme branch
+
+Update README.md on feature branch
+
+Push feature branch
+
+Create pull request
+
+Review and merge pull request
+
+Pull merged changes into main
+
+Reset checklist to recorded progress
+
+## **Final Result for your practical journal**
+
+**Result:** Successfully created and cloned a Bitbucket repository, created and pushed README.md, documented access control permissions, created a feature branch, updated the README file, and performed pull request creation and merging.
+
+Remember: Mark the collaborator-related steps as completed only if you actually perform them. You can complete the branch and pull request tasks independently.
+
+**My suggestion:** Complete Task 2 documentation first, then perform Task 3 in the exact command order above.
