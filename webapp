@@ -1,0 +1,9 @@
+
+C:\Users\Trupti\OneDrive\Desktop>cd Jenkins-CICD
+
+C:\Users\Trupti\OneDrive\Desktop\Jenkins-CICD>python -m http.server 8000
+Serving HTTP on :: port 8000 (http://[::]:8000/) ...
+::1 - - [19/Dec/2026 00:38:29] "GET / HTTP/1.1" 200 -
+::1 - - [19/Dec/2026 00:38:30] code 404, message File not found
+::1 - - [19/Dec/2026 00:38:30] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [19/Dec/2026 00:38:33] "GET /hello.html HTTP/1.1" 200 -
